@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Keep the admin dashboard and its auth-gated sub-pages out of search results
+Disallow: /adminpages/
+
+Sitemap: https://www.velroxgear.com/sitemap.xml

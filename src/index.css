@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-velrox: "Eurostile Bold Extended", "Microgramma", "Bank Gothic", "Arial Black", sans-serif;
+  --font-industries: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
+  --animate-logoShine: logoShine 2.8s infinite;
+
+  @keyframes logoShine {
+    0% {
+      left: -80%;
+    }
+    45% {
+      left: 125%;
+    }
+    100% {
+      left: 125%;
+    }
+  }
+}
